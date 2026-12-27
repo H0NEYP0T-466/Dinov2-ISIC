@@ -1,10 +1,13 @@
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="DINOv2-ISIC — Skin lesion classification research">
+</h1>
+
 <!-- ══════════════════════════════════════════════════════════════════════
      Dinov2-ISIC — Skin Lesion Classifier
      A DINOv2-B backbone (86M params) fine-tuned on ISIC 2019 (8 classes).
      Training (Colab) · FastAPI backend · React + TS frontend.
      ══════════════════════════════════════════════════════════════════════ -->
 
-<h1 align="center">🧬 Dinov2-ISIC</h1>
 <p align="center"><b>Skin Lesion Classification with DINOv2</b> — an end-to-end AI system that fine-tunes a DINOv2-B vision transformer (~86M params) on the ISIC 2019 benchmark for 8-class dermoscopic image classification.</p>
 
 <!-- Badges — Core -->
@@ -728,4 +731,4 @@ All contributors and participants are expected to follow our [Code of Conduct](C
 
 ---
 
-<p align="center">Made with ❤ by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
+<p align="center">Made with 💜 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
