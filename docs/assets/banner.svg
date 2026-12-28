@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">DINOv2-ISIC</title><desc id="d">A synthetic microscopic-texture-inspired abstract image divided into offset glass patches; illustrative artwork, not clinical data.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#231831"/><stop offset="1" stop-color="#4a283a"/></linearGradient><radialGradient id="skin" cx=".42" cy=".45" r=".8"><stop stop-color="#7d4359"/><stop offset=".38" stop-color="#bd726e"/><stop offset="1" stop-color="#f2b9a2"/></radialGradient><radialGradient id="cell"><stop stop-color="#4b294a"/><stop offset=".4" stop-color="#75435b"/><stop offset="1" stop-color="#ab6774" stop-opacity="0"/></radialGradient>
-<g id="texture"><rect width="240" height="240" fill="url(#skin)"/><path d="M7 147Q45 50 81 77T144 96T210 35L240 0V240H0Z" fill="#c88c80" opacity=".45"/><ellipse cx="123" cy="119" rx="93" ry="71" transform="rotate(23 123 119)" fill="url(#cell)"/><ellipse cx="75" cy="66" rx="43" ry="29" fill="url(#cell)"/><ellipse cx="169" cy="179" rx="58" ry="38" fill="url(#cell)"/><g stroke="#f4c6ab" opacity=".42" fill="none" stroke-width="2"><path d="M12 12Q52 45 28 96T42 166T16 230M96 0Q83 38 115 61T137 117M170 4Q166 53 198 86T194 167T229 221M76 180Q124 137 150 193T205 231"/></g><g fill="#edab9c" opacity=".45"><circle cx="42" cy="31" r="5"/><circle cx="83" cy="117" r="4"/><circle cx="154" cy="62" r="7"/><circle cx="203" cy="112" r="4"/><circle cx="27" cy="177" r="6"/><circle cx="108" cy="206" r="5"/><circle cx="221" cy="52" r="3"/></g></g><clipPath id="a"><rect width="116" height="116" rx="5"/></clipPath><clipPath id="b"><rect x="124" width="116" height="116" rx="5"/></clipPath><clipPath id="c"><rect y="124" width="116" height="116" rx="5"/></clipPath><clipPath id="d1"><rect x="124" y="124" width="116" height="116" rx="5"/></clipPath></defs>
-<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-<g transform="translate(771 30) rotate(-7 120 120)">
-<rect x="0" y="0" width="240" height="240" rx="5" fill="#150f25" opacity=".5" transform="translate(10 11)"/>
-<g clip-path="url(#a)"><use href="#texture"/></g><g transform="translate(18 -10)" clip-path="url(#b)"><use href="#texture"/><rect x="124" width="116" height="116" rx="5" fill="none" stroke="#ffe0cf" stroke-width="2"/></g>
-<g clip-path="url(#c)"><use href="#texture"/></g><g transform="translate(9 6)" clip-path="url(#d1)"><use href="#texture"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>DINOv2-ISIC</title><desc>Illustrative dermoscopic image alongside eight class scores for ISIC 2019.</desc>
+<defs><radialGradient id="skin"><stop stop-color="#ffe0bf"/><stop offset="1" stop-color="#cc9076"/></radialGradient></defs>
+<path fill="#183243" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#fff">
+<text x="50" y="144" font-weight="bold" font-size="92" letter-spacing="-3">DINOv2-ISIC</text>
+<text x="56" y="206" font-size="32" fill="#acdace">Skin lesion classification · ISIC 2019</text>
 </g>
-<text x="64" y="161" font-family="Arial,Helvetica,sans-serif" font-size="99" letter-spacing="-5" font-weight="bold" fill="#ffebdc">DINOv2–ISIC</text>
-<text x="70" y="218" font-family="Arial,sans-serif" font-size="27" fill="#e7b4b3">Visual representation research for skin images.</text>
+<circle cx="795" cy="150" r="119" fill="url(#skin)" stroke="#f9e9dc" stroke-width="6"/>
+<path fill="#87513f" d="M738 126Q734 81 769 91T827 89Q874 109 854 145T844 199Q808 224 786 202T739 181Q712 154 738 126"/>
+<path fill="#56312d" d="M758 138Q789 92 813 127T821 171Q804 194 780 170T758 138"/>
+<path stroke="#b3cfd5" stroke-width="14" d="M976 54h54M976 82h30M976 110h83M976 166h32M976 194h68M976 222h47M976 250h24"/>
+<path stroke="#75f4bd" stroke-width="14" d="M976 138h174"/>
 </svg>
